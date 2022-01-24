@@ -1,3 +1,4 @@
+
 ## 1.PROBLEM DEFINATION
 
 ## NEED STATEMENT:
@@ -21,7 +22,6 @@ A Farmer wishes to sow more seeds with less efforts. Because of increasing deman
 |9|What should be the  cost of the machine?|3000|CONSTRAINT|
 |10|what is the duration to prepare the machine?|2 MONTHS|CONSTRAINT|
 |11|Should the machine rotate automatically?|yes |FUNCTION|
-
 
 
 
