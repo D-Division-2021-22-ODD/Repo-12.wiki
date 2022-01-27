@@ -21,4 +21,27 @@ From this we build trust among our team mates, which also helps in the personali
 
 ## PERTINENT INFORMATION GATHERING
 
-### Introduction to seed sowing machine 
+### Introduction to Automated seed sowing Machine
+
+
+A seed drill is a device that sows the seeds for crops by positioning them in the soil and burying them to a specific depth. This ensures that seeds will be distributed evenly. The seed drill sows the seeds at the proper seeding rate and depth, ensuring that the seeds are covered by soil.
+
+ In the farming process, often used conventional seeding operation takes more time and more labor. The seed feed rate is more but the time required for the total operation is more and the total cost is increased due to labor, hiring of equipment. The conventional seed sowing machine is less efficient, time consuming. Today’s era is marching towards the rapid growth of all sectors including the agricultural sector. To meet the future food demands, the farmers have to implement the new techniques which will not affect the soil texture but will increase the overall crop production.
+
+### About seed sowing machine 
+
+The robotic system is an electromechanical (conveys a sense that it has agency ofits own)  and articial agent  which  is steered  by DC motor which  has four wheels.The farm is cultivated by the machine, depending on the crop considering particularrows & specic columns. The infrared sensor detects the obstacles in the path and italso   senses   turning   position   of   vehicle   at   end   of   land.   The   seed   block   can   bedetected and solved using water pressure.The machine can be controlled remotely.
+
+### Working principle
+
+The Automated seed sowing technology is a method design in order to reduce the human effortsas it requires less  amount of   manmade   labour   and  can be handle efficiently without a skilledoperator.  Seeding   manually   requires   lots   of   time,   therefore   this   technology   develops   whicheradicated much amount of time with proper efficiency, less time consuming, accuracy in sowingseed at specific distance. It works on simple mechanism, a battery operated D.C. motor is used transmits the rotary motion to theshaft  with the help  of chain  drive, and  there  is another  connection of sprocket and chain  to the rotarymotion. When the farmer puts  seeds into the hopper. As the seed  rotates, seed drops in the seed  pipe,which is connected to the furrow opener for the seeding; there is furrow closer for covering the seeds by soil.
+
+
+### MODEL
+
+PROTOTYPE
+![ADFH](https://i.ibb.co/WtzQwxj/Whats-App-Image-2022-01-28-at-2-58-19-AM.jpg)
+
+
+
+
