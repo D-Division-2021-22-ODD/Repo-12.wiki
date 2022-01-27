@@ -40,7 +40,37 @@ The Automated seed sowing technology is a method design in order to reduce the h
 ### MODEL
 
 PROTOTYPE
+
+
 ![ADFH](https://i.ibb.co/WtzQwxj/Whats-App-Image-2022-01-28-at-2-58-19-AM.jpg)
+
+![HXHSJ](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRPWxlmH2JNJCVik3J2LVVSGY2IyEjf4qkMJQ&usqp=CAU)
+
+![565](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQaaT7QMECwbXpR6sSHskByyI4uFeQjNRdXd1oFbXHDqQcZ7_CeMfqXx5OaJVwbK2G1T1c&usqp=CAU)
+
+### Component parts
+
+1. Arduino Board
+
+![ggh](https://camo.githubusercontent.com/b24d0bd762a855b2a38fed77a9e6c4319241e37c85fb770bf254060fb6295633/68747470733a2f2f7777772e726f626f6d6172742e636f6d2f696d6167652f63616368652f636174616c6f672f524d303131372f61726475696e6f2d6475652d776974682d7573622d353030783530302e6a7067)
+
+2. IR Sensor
+
+
+![jghkrht](https://camo.githubusercontent.com/58a62e420ae8fb6eb67aa1de4c6991673cdcf68a97acd7879f12b58074994ce2/68747470733a2f2f72756b6d696e696d312e666c6978636172742e636f6d2f696d6167652f3431362f3431362f6b706f646f6377302f6c6561726e696e672d746f792f332f762f652f69722d696e6672617265642d6f62737461636c652d61766f6964616e63652d73656e736f722d6d6f64756c652d73756e726f626f746963732d6f726967696e616c2d696d6167337578786e7a786774726e612e6a7065673f713d3730)
+
+3.Relay modul
+
+![hjrtjrh](https://protosupplies.com/wp-content/uploads/2017/12/Relay-Module-2-x-5V.jpg)
+
+
+4.DC motor
+
+![HGJRH](https://4.imimg.com/data4/EW/VQ/MY-10622252/dc-motor-500x500.jpg)
+
+5. BATTERY
+
+![TJHK](https://m.media-amazon.com/images/I/61gLEz0aatL._SL1500_.jpg)
 
 
 
